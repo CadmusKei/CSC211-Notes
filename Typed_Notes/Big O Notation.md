@@ -1,3 +1,4 @@
+# Big O Notation
 
 We can describe Big O as:
 
@@ -16,11 +17,8 @@ We can describe Big O as:
 
 n = amount of data (A variable like $x$)
 
-<aside> 📐
 
 > Big O is an estimation
-
-</aside>
 
 When finding the performance, try considering different inputs at varied values and elements. eg how big a number is or the size of an array.
 
@@ -42,11 +40,8 @@ int addUp(int n) {
 
 Think about how many steps we have for n = 1000 compared to n = 10.
 
-<aside> 📏
 
 > The number of steps grows linearly with the size of n
-
-</aside>
 
 If it helps we can also visualise these as functions or graphs. The steps are directly proportional to the steps so we can say its like $y = x$.
 
@@ -221,10 +216,6 @@ void example10(int n) {
     example10(n/2);
     example10(n/2);
 } 
-``` 
-**T(n) = 3T(n/2) + 1** | **O(n^log₂(3)) ≈ O(n^1.585)**
+```
+**T(n) = 3T(n/2) + 1 | O(n^log₂(3)) ≈ O(n^1.585)**
 
- Branching factor = 3, input halves → 3^k · T(n/2^k) + geometric sum.
----
-
-![[Time Complexity.pdf]]

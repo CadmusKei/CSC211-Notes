@@ -1,4 +1,4 @@
-# **Iteration**
+# Iteration and Recursion
 
 Iterative algorithms are algorithms that have a **loop** within them (Since there are multiple iterations) eg: _while_ and _for._
 
@@ -111,11 +111,7 @@ The final important idea to keep in mind when writing recursive code is that the
 
 [https://pythontutor.com/visualize.html#mode=edit](https://pythontutor.com/visualize.html#mode=edit)
 
-<aside> ✨
 
-Paste this code in python tutor! A tool that visualises the steps in your code!
-
-</aside>
 
 ```python
 def mult_recurs(a, b):
@@ -128,12 +124,6 @@ print(mult_recurs(5, 4))
 ```
 
 > You can use python tutor for Java too!
-
-<aside> ✨
-
-Try writing the Java version and visualising it on python tutor.
-
-</aside>
 
 ```java
 public class MergeSort{
@@ -173,8 +163,7 @@ static int power_rec(int a, int b)
     }
 ```
 
-<aside> ✨
 
 Just because recursion can reduce time complexity doesn't mean it is always more efficient, due to scope levels it can take more space than a single variable inerrable algorithm.
 
-</aside>
+---
