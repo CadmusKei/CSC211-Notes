@@ -1,6 +1,6 @@
 # CSC211
 
-These notes cover content for the first semester of my second year for Computer Science. It contains some of my personally handwritten lectures notes, typed notes and answered tutorials. 
+These notes cover content for the first semester of my second year for Computer Science. It contains some of my personally handwritten lecture notes, typed notes and tutorials. 
 
 The semesters module covers Data Structures, Complexity Analysis, Hashing and Data Strucure Specific Functions. 
 
